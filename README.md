@@ -1,6 +1,6 @@
 # 🎯 Job Radar — AI-Powered Daily Job Digest
 
-> Upload your resume. Set your preferences. Get a personalized job digest every morning — powered by Claude AI.
+> Upload your resume. Set your preferences. Get a personalized job digest every morning.
 
 ![Job Radar](https://img.shields.io/badge/React-18-61DAFB?logo=react) ![Node.js](https://img.shields.io/badge/Node.js-20-339933?logo=node.js) ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript) ![Anthropic](https://img.shields.io/badge/Claude-AI-orange)
 
@@ -20,7 +20,7 @@
 |-------|-----------|
 | Frontend | React 18, TypeScript, Vite, TailwindCSS |
 | Backend | Node.js, Express, TypeScript |
-| AI | Anthropic Claude API (claude-sonnet-4-20250514) |
+| AI | Anthropic Claude API (claude-sonnet-4-5) |
 | PDF Parsing | pdf-parse |
 | DOCX Parsing | mammoth |
 | File Upload | Multer |
