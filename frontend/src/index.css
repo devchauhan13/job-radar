@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --accent: #1a6ef5;
+    --accent-dark: #1355c7;
+  }
+
+  * {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+  }
+
+  h1, h2, h3, h4, h5 {
+    font-family: 'Syne', sans-serif;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: 'Syne', sans-serif;
+  }
+  .font-body {
+    font-family: 'DM Sans', sans-serif;
+  }
+  .font-mono {
+    font-family: 'DM Mono', monospace;
+  }
+  .bg-accent {
+    background-color: #1a6ef5;
+  }
+  .bg-accent-dark {
+    background-color: #1355c7;
+  }
+  .bg-accent-soft {
+    background-color: #e8f0fe;
+  }
+  .bg-accent-glow {
+    background-color: rgba(26, 110, 245, 0.08);
+  }
+  .text-accent {
+    color: #1a6ef5;
+  }
+  .border-accent {
+    border-color: #1a6ef5;
+  }
+  .hover\:bg-accent-dark:hover {
+    background-color: #1355c7;
+  }
+  .ring-accent\/10 {
+    --tw-ring-color: rgba(26, 110, 245, 0.1);
+  }
+  .focus\:border-accent:focus {
+    border-color: #1a6ef5;
+  }
+  .focus\:ring-accent\/10:focus {
+    --tw-ring-color: rgba(26, 110, 245, 0.1);
+  }
+  .accent-accent {
+    accent-color: #1a6ef5;
+  }
+}
+
+/* Smooth scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d1d5db;
+  border-radius: 99px;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s ease;
+}
